@@ -6,154 +6,7 @@
 <title>单依纯 · 2026年12月行程与音乐荣誉档案</title>
 <meta name="description" content="单依纯 2026 年 12 月行程时间线：北京「纯妹妹2.0」收官演唱会、实体专辑《纯妹妹》、全新EP《独白》、江苏卫视 2027 跨年；以及 2026 年度 TMEA、浪潮音乐大赏获奖记录。">
 <meta name="theme-color" content="#0a0910">
-<style>
-  *,*::before,*::after{box-sizing:border-box}
-  :root{
-    --bg:#0a0910;
-    --bg-soft:#12101a;
-    --line:rgba(255,255,255,.09);
-    --txt:#efeaf7;
-    --dim:#a89fb8;
-    --dim2:#7a7189;
-    --violet:#b98cff;
-    --rose:#ff9ec4;
-    --mint:#8ef0dc;
-    --gold:#f4d58d;
-  }
-  html{scroll-behavior:smooth}
-  body{
-    margin:0;background:var(--bg);color:var(--txt);
-    font-family:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
-    -webkit-font-smoothing:antialiased;line-height:1.7;overflow-x:hidden;
-  }
-  a{color:inherit;text-decoration:none}
-  .wrap{width:min(1080px,calc(100% - 44px));margin:0 auto}
-
-  /* ---------- 背景光晕 ---------- */
-  .aurora{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-  .aurora span{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:float 18s ease-in-out infinite}
-  .aurora span:nth-child(1){width:46vw;height:46vw;left:-12vw;top:-10vw;background:rgba(150,90,255,.5)}
-  .aurora span:nth-child(2){width:38vw;height:38vw;right:-10vw;top:12vh;background:rgba(255,120,180,.32);animation-delay:-6s}
-  .aurora span:nth-child(3){width:42vw;height:42vw;left:26vw;bottom:-18vw;background:rgba(80,220,200,.22);animation-delay:-11s}
-  @keyframes float{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(2vw,-3vh,0) scale(1.12)}}
-
-  /* ---------- 导航 ---------- */
-  header{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);background:rgba(10,9,16,.62);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:62px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em}
-  .brand i{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--violet),var(--rose));box-shadow:0 0 14px rgba(185,140,255,.9)}
-  .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:13.5px;color:var(--dim)}
-  .nav ul a{transition:color .25s}
-  .nav ul a:hover{color:#fff}
-  @media(max-width:640px){.nav ul{gap:14px;font-size:12px}}
-
-  /* ---------- Hero ---------- */
-  .hero{position:relative;z-index:1;padding:clamp(64px,11vw,132px) 0 clamp(48px,7vw,80px)}
-  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.32em;
-    color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:7px 16px;background:rgba(255,255,255,.03)}
-  .kicker b{color:var(--mint);font-weight:600;letter-spacing:.2em}
-  h1{margin:26px 0 6px;font-size:clamp(56px,13vw,132px);line-height:.94;letter-spacing:.02em;font-weight:800;
-    background:linear-gradient(100deg,#fff 6%,var(--violet) 42%,var(--rose) 66%,var(--mint) 92%);
-    -webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero .en{margin:0;font-size:clamp(12px,1.6vw,15px);letter-spacing:.5em;color:var(--dim2);text-transform:uppercase}
-  .hero p.lead{max-width:620px;margin:26px 0 0;font-size:clamp(14.5px,1.7vw,17px);color:var(--dim);line-height:1.95}
-  .hero p.lead em{font-style:normal;color:#fff;border-bottom:1px solid rgba(185,140,255,.6);padding-bottom:1px}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
-  .stat{border:1px solid var(--line);border-radius:16px;padding:18px 16px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.01))}
-  .stat strong{display:block;font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-.01em;
-    background:linear-gradient(120deg,#fff,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .stat span{font-size:12px;color:var(--dim2);letter-spacing:.08em}
-  @media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}}
-
-  /* ---------- 通用区块 ---------- */
-  section{position:relative;z-index:1;padding:clamp(52px,7vw,86px) 0}
-  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:34px}
-  .sec-head h2{margin:0;font-size:clamp(24px,3.4vw,34px);letter-spacing:.04em}
-  .sec-head h2 small{display:block;font-size:11.5px;letter-spacing:.34em;color:var(--dim2);font-weight:500;margin-bottom:10px}
-  .sec-head p{margin:0;color:var(--dim2);font-size:13px}
-
-  /* ---------- 筛选 ---------- */
-  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
-  .chip{cursor:pointer;font-size:13px;color:var(--dim);border:1px solid var(--line);border-radius:999px;
-    padding:7px 16px;background:rgba(255,255,255,.03);transition:.25s;font-family:inherit}
-  .chip:hover{color:#fff;border-color:rgba(255,255,255,.3)}
-  .chip.on{color:#0a0910;background:linear-gradient(120deg,var(--violet),var(--rose));border-color:transparent;font-weight:700}
-
-  /* ---------- 时间线 ---------- */
-  .tl{position:relative;padding-left:26px;margin:0;list-style:none}
-  .tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;
-    background:linear-gradient(180deg,transparent,var(--violet),var(--rose),var(--mint),transparent);opacity:.55}
-  .tl li{position:relative;padding:0 0 30px 6px;transition:opacity .3s}
-  .tl li::before{content:"";position:absolute;left:-26px;top:9px;width:11px;height:11px;border-radius:50%;
-    background:#0a0910;border:2px solid var(--violet);box-shadow:0 0 0 4px rgba(185,140,255,.12)}
-  .tl li[data-type="release"]::before{border-color:var(--mint);box-shadow:0 0 0 4px rgba(142,240,220,.12)}
-  .tl li[data-type="show"]::before{border-color:var(--rose);box-shadow:0 0 0 4px rgba(255,158,196,.12)}
-  .tl li.hide{display:none}
-  .tl time{font-size:12.5px;letter-spacing:.16em;color:var(--dim2);display:block;margin-bottom:6px}
-  .tl h3{margin:0 0 8px;font-size:clamp(16px,2.2vw,20px);letter-spacing:.01em}
-  .tl h3 .tag{display:inline-block;vertical-align:middle;margin-left:10px;font-size:11px;letter-spacing:.1em;
-    padding:2px 9px;border-radius:6px;font-weight:600}
-  .tag.show{color:var(--rose);background:rgba(255,158,196,.12);border:1px solid rgba(255,158,196,.28)}
-  .tag.release{color:var(--mint);background:rgba(142,240,220,.1);border:1px solid rgba(142,240,220,.26)}
-  .tag.milestone{color:var(--gold);background:rgba(244,213,141,.1);border:1px solid rgba(244,213,141,.26)}
-  .tl p{margin:0;color:var(--dim);font-size:14.5px;max-width:760px}
-  .tl p b{color:#fff;font-weight:600}
-
-  /* ---------- 倒计时 ---------- */
-  .count{border:1px solid var(--line);border-radius:22px;padding:clamp(26px,4vw,42px);
-    background:radial-gradient(120% 140% at 12% 0%,rgba(185,140,255,.18),transparent 60%),
-               radial-gradient(120% 140% at 92% 100%,rgba(255,158,196,.14),transparent 62%),
-               rgba(255,255,255,.02);
-    display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
-  .count h3{margin:0 0 8px;font-size:clamp(19px,2.6vw,25px)}
-  .count p{margin:0;color:var(--dim);font-size:13.5px}
-  .clock{display:flex;gap:12px}
-  .clock div{min-width:74px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:12px 10px;background:rgba(0,0,0,.28)}
-  .clock b{display:block;font-size:clamp(22px,3.4vw,30px);font-weight:800;font-variant-numeric:tabular-nums;
-    background:linear-gradient(120deg,#fff,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .clock span{font-size:10.5px;letter-spacing:.22em;color:var(--dim2)}
-  @media(max-width:560px){.clock div{min-width:0;flex:1}}
-
-  /* ---------- 荣誉 ---------- */
-  .awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-  .award{position:relative;border:1px solid var(--line);border-radius:20px;padding:26px 24px 24px;
-    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.012));overflow:hidden;
-    transition:transform .35s,border-color .35s}
-  .award:hover{transform:translateY(-4px);border-color:rgba(185,140,255,.42)}
-  .award::after{content:"";position:absolute;inset:auto -30% -60% auto;width:220px;height:220px;border-radius:50%;
-    background:radial-gradient(circle,rgba(185,140,255,.24),transparent 68%)}
-  .award .date{font-size:12px;letter-spacing:.18em;color:var(--dim2)}
-  .award h3{margin:12px 0 4px;font-size:18px}
-  .award .org{font-size:12.5px;color:var(--dim2);margin-bottom:18px}
-  .award ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  .award li{display:flex;gap:11px;font-size:14px;color:var(--dim)}
-  .award li::before{content:"✦";color:var(--gold);flex:none;font-size:13px;line-height:1.6}
-  .award li b{color:#fff;font-weight:700}
-
-  /* ---------- 关于 ---------- */
-  .about{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
-  @media(max-width:780px){.about{grid-template-columns:1fr}}
-  .card{border:1px solid var(--line);border-radius:20px;padding:28px 26px;background:rgba(255,255,255,.025)}
-  .card h3{margin:0 0 14px;font-size:16px;letter-spacing:.14em;color:var(--dim)}
-  .card p{margin:0 0 14px;color:var(--dim);font-size:14.5px}
-  .card p:last-child{margin-bottom:0}
-  .card p b{color:#fff}
-  .works{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-  .works span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--txt);background:rgba(255,255,255,.03)}
-
-  /* ---------- 来源 ---------- */
-  .src{font-size:13px;color:var(--dim2);line-height:2.1}
-  .src a{border-bottom:1px dashed rgba(255,255,255,.22);transition:.2s}
-  .src a:hover{color:#fff;border-color:#fff}
-
-  footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:34px 0 46px;font-size:12.5px;color:var(--dim2)}
-  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-
-  /* ---------- 入场动画 ---------- */
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.aurora span{animation:none}}
-</style>
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -171,7 +24,6 @@
 </header>
 
 <main>
-  <!-- Hero -->
   <section class="hero">
     <div class="wrap">
       <div class="kicker">2026 年 12 月 · <b>MONTHLY FILE</b></div>
@@ -191,7 +43,6 @@
     </div>
   </section>
 
-  <!-- 时间线 -->
   <section id="timeline">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -250,7 +101,6 @@
     </div>
   </section>
 
-  <!-- 倒计时 -->
   <section id="count">
     <div class="wrap">
       <div class="count reveal">
@@ -268,7 +118,6 @@
     </div>
   </section>
 
-  <!-- 荣誉 -->
   <section id="awards">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -299,7 +148,6 @@
     </div>
   </section>
 
-  <!-- 关于 -->
   <section id="about">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -324,13 +172,12 @@
     </div>
   </section>
 
-  <!-- 来源 -->
   <section id="sources" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head reveal"><h2><small>SOURCES</small>信息来源</h2></div>
       <div class="src reveal">
         · 北京市人民政府 · 文旅演出日历：<a href="https://www.beijing.gov.cn/fwcj/calendar/whyc/6b1f65c176eb781bb7e7c3d9.html" target="_blank" rel="noopener">单依纯「纯妹妹2.0」2026 演唱会（12.18—12.20 国家体育馆）</a><br>
-        · 北方网 / 江苏卫视：<a href="http://ent.enorth.com.cn/system/2026/12/16/060105254.shtml" target="_blank" rel="noopener">《更好 2027 江苏卫视跨年演唱会》首波阵容官宣</a>、<a href="https://m.zh.bendibao.com/xiuxian/107583.shtm" target="_blank" rel="noopener">最新消息汇总（时间 / 地点 / 阵容）</a><br>
+        · 江苏卫视 / 北方网：<a href="http://ent.enorth.com.cn/system/2026/12/16/060105254.shtml" target="_blank" rel="noopener">《更好 2027 江苏卫视跨年演唱会》首波阵容官宣</a>、<a href="https://m.zh.bendibao.com/xiuxian/107583.shtm" target="_blank" rel="noopener">最新消息汇总（时间 / 地点 / 阵容）</a><br>
         · 腾讯新闻：<a href="http://news.qq.com/rain/a/20260817A0999M00" target="_blank" rel="noopener">第七届 TMEA 荣誉名单（年度最佳内地女歌手）</a><br>
         · 澎湃新闻 / 中国网：<a href="https://www.thepaper.cn/newsDetail_forward_34025432" target="_blank" rel="noopener">第四届浪潮音乐大赏荣誉揭晓</a><br>
         · QQ 音乐：<a href="https://y.qq.com/n/ryqq_v2/albumDetail/110734066" target="_blank" rel="noopener">EP《独白》专辑页</a><br>
@@ -347,49 +194,6 @@
   </div>
 </footer>
 
-<script>
-  // 倒计时：2026-12-31 19:30 (UTC+8)
-  (function () {
-    var target = new Date('2026-12-31T19:30:00+08:00').getTime();
-    var box = document.getElementById('clock');
-    var map = {};
-    box.querySelectorAll('b').forEach(function (b) { map[b.dataset.u] = b; });
-    function pad(n) { return n < 10 ? '0' + n : '' + n; }
-    function tick() {
-      var left = target - Date.now();
-      if (left < 0) left = 0;
-      var s = Math.floor(left / 1000);
-      map.d.textContent = pad(Math.floor(s / 86400));
-      map.h.textContent = pad(Math.floor(s % 86400 / 3600));
-      map.m.textContent = pad(Math.floor(s % 3600 / 60));
-      map.s.textContent = pad(s % 60);
-    }
-    tick();
-    setInterval(tick, 1000);
-  })();
-
-  // 时间线筛选
-  document.querySelectorAll('.chip').forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      document.querySelectorAll('.chip').forEach(function (c) { c.classList.remove('on'); });
-      chip.classList.add('on');
-      var f = chip.dataset.filter;
-      document.querySelectorAll('.tl li').forEach(function (li) {
-        li.classList.toggle('hide', f !== 'all' && li.dataset.type !== f);
-      });
-    });
-  });
-
-  // 滚动入场
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(function (el, i) {
-    el.style.transitionDelay = (i % 4) * 60 + 'ms';
-    io.observe(el);
-  });
-</script>
+<script src="./app.js"></script>
 </body>
 </html>
